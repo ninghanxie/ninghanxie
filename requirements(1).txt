@@ -1,0 +1,5 @@
+numpy>=1.23
+scipy>=1.9
+pulp>=2.7
+matplotlib>=3.6
+pandas>=1.5
